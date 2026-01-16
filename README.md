@@ -78,14 +78,6 @@ Choose mode (1 or 2):
 - `-o <file>` - Custom output file
 - `-h` - Show help
 
-### Python Script (Direct)
-
-```bash
-python img2ascii.py image.jpg           # Basic conversion
-python img2ascii.py -w 150 image.png    # Custom width
-python img2ascii.py -o art.txt image.jpg # Save to file
-```
-
 ## 🎯 Example
 
 **Input image:** `demo/image.jpg`

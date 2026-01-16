@@ -78,14 +78,6 @@ Choose mode (1 or 2):
 - `-o <फ़ाइल>` - कस्टम आउटपुट फ़ाइल
 - `-h` - मदद दिखाएं
 
-### Python स्क्रिप्ट (सीधे)
-
-```bash
-python img2ascii.py image.jpg           # बेसिक कन्वर्ज़न
-python img2ascii.py -w 150 image.png    # कस्टम चौड़ाई
-python img2ascii.py -o art.txt image.jpg # फ़ाइल में सेव करें
-```
-
 ## 🎯 उदाहरण
 
 **इनपुट इमेज:** `demo/image.jpg`

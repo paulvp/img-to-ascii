@@ -78,14 +78,6 @@ Choose mode (1 or 2):
 - `-o <файл>` - Пользовательский выходной файл
 - `-h` - Показать справку
 
-### Python-скрипт (Напрямую)
-
-```bash
-python img2ascii.py image.jpg           # Базовая конвертация
-python img2ascii.py -w 150 image.png    # Пользовательская ширина
-python img2ascii.py -o art.txt image.jpg # Сохранить в файл
-```
-
 ## 🎯 Пример
 
 **Входное изображение:** `demo/image.jpg`
